@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <title>Statistik Aktivitas Berjalan Kak</title>
+    
+     <!--navbar start-->
+     <div class="navbar">
+        Fatma
+    </div>
+    <!--navbar end-->
+
+</head>
+<body>
+    <!--carousel start-->
+    <div class="">
+        
+    </div>
+    <!--carousel end-->
+
+    <!--graphic start-->
+    <div class="grafik">
+        <h2>Look your graph!</h2>
+        <h3>Rata-rata Per hari</h3>
+        <div class="info">
+            <div>
+                <div class="symbol">
+                    <span class="material-symbols-outlined">
+                    steps
+                    </span>
+                <h2>7,237</h2>
+                </div>
+                <a>Steps</a>
+            </div>
+            <div>
+                <div class="symbol">
+                    <span class="material-symbols-outlined">
+                        local_fire_department
+                        </span>
+                    <h2>523</h2>
+                </div>
+                <a>Kcal</a>
+            </div>
+        </div>
+        <canvas id="myChart"></canvas>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.min.js"></script>
+        <div class="main-graph">
+            <canvas id="myChart"></canvas>
+          </div>
+          
+          <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+          
+          <script>
+            const ctx = document.getElementById('myChart');
+          
+            new Chart(ctx, {
+              type: 'bar',
+              data: {
+                labels: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                datasets: [{
+                  label: '# of Votes',
+                  data: [12, 19, 3, 5, 2, 3, 6],
+                  backgroundColor: [
+                    'rgba(75, 192, 192, 0.5)', 
+                    ],
+                    borderColor: [
+                    'rgba(75, 192, 192, 1)', 
+                    ],
+                  borderWidth: 1
+                }]
+              },
+              options: {
+                scales: {
+                  y: {
+                    beginAtZero: true
+                  }
+                }
+              }
+            });
+          </script>
+
+    </div>
+    <!--graphic end-->
+
+    <!--table start-->
+    <div class="table-container">
+        <table class="main-table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Langkah</th>
+                    <th>Jarak</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>20 mar</td>
+                    <td>5387</td>
+                    <td>20km</td>
+                </tr>
+                <tr>
+                    <td>78</td>
+                    <td>ayak</td>
+                    <td>tarissa</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <!--table end-->
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: sans-serif;
+    background-color: white;
+    margin: 80px;
+  }
+  .navbar {
+    background-color:rgb(145, 168, 146); 
+    color: white;              
+    padding: 15px 20px;        
+    text-align: start;        
+    font-size: 20px;           
+    font-weight: bold;         
+    position: fixed;           
+    top: 0;
+    left: 0;
+    width: 100%;               
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+    z-index: 1000;             
+  }
+.grafik {
+    width: 100%;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+}
+h3 {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+.symbol {
+    display: flex;
+}
+span {
+    margin-top: 20px;
+    margin-right: 20px;
+}
+a {
+    display: flex;
+    justify-content: center;
+}
+.main-graph {
+    margin-top: 30px;
+    justify-content: center;
+}
+.table-container {
+    padding: 40px;
+    width: 100%;
+    margin-top: 0px; 
+}
+.main-table {
+    width: 100%;
+    background-color: #ffffff; 
+}
+.main-table th, 
+.main-table td {
+    border: 1px solid #ddd; 
+    padding: 12px 15px; 
+    text-align: center; 
+}
+
+.main-table th {
+    background-color:rgb(204, 223, 210); 
+    color: black; 
+}
+
+.main-table tr:nth-child(even) {
+    background-color: #f2f2f2; 
+}
+
+.main-table tr:hover {
+    background-color:rgb(230, 233, 229); 
+}
