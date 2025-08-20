@@ -5,113 +5,198 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
-
     <title>Statistik Aktivitas Berjalan Kak</title>
-    
-     <!--navbar start-->
-     <div class="navbar">
-        Fatma
+</head>
+<body>
+    <!--navbar start-->
+    <div class="navbar">
+        Zahrin - Walking Tracker
     </div>
     <!--navbar end-->
 
-</head>
-<body>
-    <!--carousel start-->
-    <div class="">
-        
-    </div>
-    <!--carousel end-->
+    <div class="container">
+        <!--welcome card start-->
+        <div class="welcome-card">
+            <h1>🚶‍♀️ Welcome Back, Zahrin!</h1>
+            <p>Keep up the great work with your daily walking activities</p>
+        </div>
+        <!--welcome card end-->
 
-    <!--graphic start-->
-    <div class="grafik">
-        <h2>Look your graph!</h2>
-        <h3>Rata-rata Per hari</h3>
-        <div class="info">
-            <div>
-                <div class="symbol">
-                    <span class="material-symbols-outlined">
-                    steps
-                    </span>
-                <h2>7,237</h2>
-                </div>
-                <a>Steps</a>
+        <!--quick stats start-->
+        <div class="quick-stats">
+            <div class="stat-card">
+                <h4>This Week</h4>
+                <p class="number">51,659</p>
+                <small>Total Steps</small>
             </div>
-            <div>
-                <div class="symbol">
-                    <span class="material-symbols-outlined">
-                        local_fire_department
-                        </span>
-                    <h2>523</h2>
-                </div>
-                <a>Kcal</a>
+            <div class="stat-card">
+                <h4>Best Day</h4>
+                <p class="number">8,543</p>
+                <small>Steps</small>
+            </div>
+            <div class="stat-card">
+                <h4>Goal Progress</h4>
+                <p class="number">72%</p>
+                <small>Weekly Target</small>
             </div>
         </div>
-        <canvas id="myChart"></canvas>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.min.js"></script>
-        <div class="main-graph">
-            <canvas id="myChart"></canvas>
-          </div>
-          
-          <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-          
-          <script>
+        <!--quick stats end-->
+
+        <!--achievements start-->
+        <div class="achievements">
+            <h3>🏆 Recent Achievements</h3>
+            <div class="achievement-badges">
+                <div class="badge">
+                    <span class="material-symbols-outlined">emoji_events</span>
+                    7K Steps Daily
+                </div>
+                <div class="badge">
+                    <span class="material-symbols-outlined">local_fire_department</span>
+                    500 Kcal Burned
+                </div>
+                <div class="badge">
+                    <span class="material-symbols-outlined">trending_up</span>
+                    Weekly Goal
+                </div>
+            </div>
+        </div>
+        <!--achievements end-->
+
+        <!--graphic start-->
+        <div class="grafik">
+            <h2>📊 Look at your progress!</h2>
+            <h3>Rata-rata Per Hari</h3>
+            <div class="info">
+                <div class="info-card">
+                    <div class="symbol">
+                        <span class="material-symbols-outlined">steps</span>
+                        <h2>7,237</h2>
+                    </div>
+                    <a>Steps</a>
+                </div>
+                <div class="info-card">
+                    <div class="symbol">
+                        <span class="material-symbols-outlined">local_fire_department</span>
+                        <h2>523</h2>
+                    </div>
+                    <a>Kcal</a>
+                </div>
+            </div>
+            <div class="main-graph">
+                <canvas id="myChart"></canvas>
+            </div>
+        </div>
+        <!--graphic end-->
+
+        <!--table start-->
+        <div class="table-container">
+            <h3>📅 Activity History</h3>
+            <table class="main-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Langkah</th>
+                        <th>Jarak</th>
+                        <th>Kalori</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>20 Mar 2024</td>
+                        <td>8,543</td>
+                        <td>6.2 km</td>
+                        <td>425 kcal</td>
+                        <td><span style="color: rgb(145, 168, 146); font-weight: bold;">✓ Goal Achieved</span></td>
+                    </tr>
+                    <tr>
+                        <td>19 Mar 2024</td>
+                        <td>7,820</td>
+                        <td>5.8 km</td>
+                        <td>390 kcal</td>
+                        <td><span style="color: rgb(145, 168, 146); font-weight: bold;">✓ Goal Achieved</span></td>
+                    </tr>
+                    <tr>
+                        <td>18 Mar 2024</td>
+                        <td>6,234</td>
+                        <td>4.5 km</td>
+                        <td>312 kcal</td>
+                        <td><span style="color: #ff9800; font-weight: bold;">⚠ Below Goal</span></td>
+                    </tr>
+                    <tr>
+                        <td>17 Mar 2024</td>
+                        <td>9,105</td>
+                        <td>6.8 km</td>
+                        <td>468 kcal</td>
+                        <td><span style="color: rgb(145, 168, 146); font-weight: bold;">🎉 Exceeded Goal</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <!--table end-->
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script>
+        // Wait for DOM and Chart.js to load
+        window.addEventListener('load', function() {
             const ctx = document.getElementById('myChart');
-          
-            new Chart(ctx, {
-              type: 'bar',
-              data: {
-                labels: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-                datasets: [{
-                  label: '# of Votes',
-                  data: [12, 19, 3, 5, 2, 3, 6],
-                  backgroundColor: [
-                    'rgba(75, 192, 192, 0.5)', 
-                    ],
-                    borderColor: [
-                    'rgba(75, 192, 192, 1)', 
-                    ],
-                  borderWidth: 1
-                }]
-              },
-              options: {
-                scales: {
-                  y: {
-                    beginAtZero: true
-                  }
-                }
-              }
-            });
-          </script>
-
-    </div>
-    <!--graphic end-->
-
-    <!--table start-->
-    <div class="table-container">
-        <table class="main-table">
-            <thead>
-                <tr>
-                    <th>Date</th>
-                    <th>Langkah</th>
-                    <th>Jarak</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>20 mar</td>
-                    <td>5387</td>
-                    <td>20km</td>
-                </tr>
-                <tr>
-                    <td>78</td>
-                    <td>ayak</td>
-                    <td>tarissa</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-    
-    <!--table end-->
-
+            
+            if (ctx && typeof Chart !== 'undefined') {
+                new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                        datasets: [{
+                            label: 'Steps',
+                            data: [6234, 7820, 8543, 6890, 9105, 7237, 8156],
+                            backgroundColor: 'rgba(145, 168, 146, 0.1)',
+                            borderColor: 'rgb(145, 168, 146)',
+                            borderWidth: 3,
+                            fill: true,
+                            tension: 0.4,
+                            pointBackgroundColor: 'rgb(145, 168, 146)',
+                            pointBorderColor: 'white',
+                            pointBorderWidth: 2,
+                            pointRadius: 6,
+                            pointHoverRadius: 8
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                grid: {
+                                    color: 'rgba(0, 0, 0, 0.05)'
+                                },
+                                ticks: {
+                                    color: '#666'
+                                }
+                            },
+                            x: {
+                                grid: {
+                                    display: false
+                                },
+                                ticks: {
+                                    color: '#666'
+                                }
+                            }
+                        }
+                    }
+                });
+            } else {
+                console.error('Chart.js not loaded or canvas element not found');
+                // Show fallback content
+                document.getElementById('myChart').innerHTML = '<p style="text-align: center; color: #999; padding: 50px;">Chart could not be loaded. Please check your internet connection.</p>';
+            }
+        });
+    </script>
 </body>
 </html>
